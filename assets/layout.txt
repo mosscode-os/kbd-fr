@@ -1,0 +1,18 @@
+# Mosscode keyboard layout: French AZERTY.
+# Keys separated by spaces; {shift} {bksp} {sym} {abc} {extra} {space} {enter} {gap} are special.
+extra=éç
+[lower]
+a z e r t y u i o p
+q s d f g h j k l m
+{shift} w x c v b n ’ {bksp}
+{sym} {extra} , {space} . {enter}
+[upper]
+A Z E R T Y U I O P
+Q S D F G H J K L M
+{shift} W X C V B N ’ {bksp}
+{sym} {extra} , {space} . {enter}
+[extra]
+é è ê ë à â ç ù û ü
+É È Ê À Â Ç Ù Û Ô Î
+ô î ï œ Œ æ « » € °
+{abc} {space} {bksp}

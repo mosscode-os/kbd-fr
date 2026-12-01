@@ -1,0 +1,13 @@
+{
+  "id": "org.mosscode.kbd-fr",
+  "type": "keyboard",
+  "layout": "fr-azerty",
+  "layout_name": "Français (AZERTY)",
+  "name": "Tastatur Französisch",
+  "version": "1.0.0",
+  "os_min": "0.15",
+  "category": "Tastaturen",
+  "description": "Französisches AZERTY-Layout mit einer Ebene für é, è, ê, à, ç, ù, œ und « ».",
+  "i18n": {"en": {"name": "French keyboard", "description": "French AZERTY layout with a layer for é, è, ê, à, ç, ù, œ and « »."},
+           "fr": {"name": "Clavier français", "description": "Disposition AZERTY avec une rangée pour é, è, ê, à, ç, ù, œ et « »."}}
+}
