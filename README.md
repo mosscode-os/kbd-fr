@@ -1,26 +1,40 @@
-# Mosscode-Tastatur Französisch (Français (AZERTY))
+# Mosscode keyboard French (Français (AZERTY))
 
-Tastaturlayout für die Bildschirmtastatur von [Mosscode](https://github.com/mosscode-os/mosscode), ab Gate-ABI 0.15 (OS 0.28.0). Nach der Installation aus dem Store steht „Français (AZERTY)“ in den Einstellungen unter „Tastatur“; Antippen schaltet es an. Mit mehreren aktiven Layouts wechselt die Tastaturtaste unten links zwischen ihnen. Wählt man die passende Sprache, schaltet das OS das Layout selbst ein.
+**English** · [Deutsch](README.de.md)
 
-Die Taste neben „1#“ öffnet eine eigene Ebene für é, è, ê, ë, à, â, ç, ù, û, ü, ô, î, ï, œ, æ, « », € und °.
+> [!WARNING]
+> **Never tested on real hardware.** Mosscode has so far only run in the desktop simulator and in host tests. The drivers for the M5Stack PaperMono (e-paper, touch, LoRa, NFC, power) have not run on a real device yet; hardware bring-up starts in mid-December 2026. Flashing may fail or leave the device in a state that needs recovery. Use at your own risk.
 
-## Inhalt
+Keyboard layout for the on-screen keyboard of [Mosscode](https://github.com/mosscode-os/mosscode), from Gate ABI 0.15 (OS 0.28.0). After installing from the store, "Français (AZERTY)" appears in the settings under "Keyboard"; tapping it switches it on. With several active layouts, the keyboard key at the bottom left cycles through them. If you pick the matching language, the OS switches the layout on by itself.
 
-| Datei | Inhalt |
+The key next to "1#" opens a separate layer for é, è, ê, ë, à, â, ç, ù, û, ü, ô, î, ï, œ, æ, « », € and °.
+
+|  |
+| --- |
+| <img src="docs/images/settings-fr.png" width="240" alt="Settings with the layout Français (AZERTY) active"> |
+| Settings with the layout "Français (AZERTY)" active |
+
+Screenshot from the simulator, French UI.
+
+The layout still needs to be proofread by native speakers. Corrections are welcome as pull requests.
+
+## Contents
+
+| File | Contents |
 | --- | --- |
-| `app.json` | Paket der Art `keyboard`, Layout `fr-azerty` |
-| `assets/layout.txt` | die Tasten je Ebene (Format: `mosscode/components/mc_kbd/include/mc_kbd.h`) |
-| `assets/font-*.bin` | Zusatzschriften (IBM Plex, LVGL-Binärformat) für œ und Œ |
+| `app.json` | package of kind `keyboard`, layout `fr-azerty` |
+| `assets/layout.txt` | the keys per layer (format: `mosscode/components/mc_kbd/include/mc_kbd.h`) |
+| `assets/font-*.bin` | extra fonts (IBM Plex, LVGL binary format) for œ and Œ |
 
-## Bauen
+## Building
 
 ```sh
 ./build.sh            # build/org.mosscode.kbd-fr-<version>.spore
-./build.sh --fonts    # vorher die Schriften neu erzeugen
+./build.sh --fonts    # regenerate the fonts first
 ```
 
-Braucht das SDK und das `spore`-Werkzeug des OS wie die Apps (`spore pack` prüft `layout.txt`); `--fonts` braucht das OS-Repo daneben und `npx` für `lv_font_conv`.
+Needs the SDK and the OS `spore` tool, like the apps (`spore pack` checks `layout.txt`); `--fonts` needs the OS repo next to it and `npx` for `lv_font_conv`.
 
-## Lizenz
+## License
 
-MIT, siehe `LICENSE`. Die Schriften stammen aus IBM Plex (SIL Open Font License 1.1, Text in `assets/LICENSE-IBMPlex.txt`).
+MIT, see `LICENSE`. The fonts come from IBM Plex (SIL Open Font License 1.1, text in `assets/LICENSE-IBMPlex.txt`).
